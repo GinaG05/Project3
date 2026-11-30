@@ -453,5 +453,18 @@ def main():
             st.write(f"**Average Satisfaction**: {avg_satisfaction:.2f}")
             st.write(f"**Average Difficulty**: {avg_difficulty:.2f}")
 
+
+if st.button("Delete all saved questionnaire data"):
+    for csv_file in [
+        CONSENT_CSV,
+        DEMOGRAPHIC_CSV,
+        TASK_CSV,
+        EXIT_CSV
+    ]:
+        if os.path.isfile(csv_file):
+            os.remove(csv_file)
+
+    st.rerun()
+
 if __name__ == "__main__":
     main()
