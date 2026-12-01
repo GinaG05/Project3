@@ -52,7 +52,11 @@ def main():
     with home:
         st.header("Introduction")
         st.write("""
-        Welcome to the Usability Testing Tool for HCI.
+        Welcome to the Usability Testing Tool for the Medical Report Generator. 
+        The goal of this app is to gain and record user feedback regarding the application and it's objective, such as: 
+        - Creating a Medical Report
+        - Navigation Usability
+        - Adding Multiple Injuries and Generation of the Medical Report
 
         In this app, you will:
         1. Provide consent for data collection.
